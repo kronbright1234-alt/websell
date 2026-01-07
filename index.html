@@ -1,0 +1,2652 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Up Shop 2025 - ร้านค้าออนไลน์คุณภาพ</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        /* Header */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.8rem;
+            font-weight: bold;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .logo-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #667eea;
+        }
+
+        .cart-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 0.7rem 1.5rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            position: relative;
+            transition: transform 0.3s;
+        }
+
+        .login-btn {
+            background: white;
+            color: #667eea;
+            border: 2px solid #667eea;
+            padding: 0.7rem 1.5rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+            margin-right: 1rem;
+        }
+
+        .login-btn:hover {
+            background: #667eea;
+            color: white;
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .user-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+
+        .logout-btn {
+            background: #ff4757;
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: opacity 0.3s;
+        }
+
+        .logout-btn:hover {
+            opacity: 0.8;
+        }
+
+        .cart-btn:hover {
+            transform: scale(1.05);
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: #ff4757;
+            color: white;
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.9) 0%, rgba(118, 75, 162, 0.9) 100%);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .cta-btn {
+            background: white;
+            color: #667eea;
+            border: none;
+            padding: 1rem 2.5rem;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        /* Features */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-card h3 {
+            color: #667eea;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Products */
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 3rem;
+            font-size: 1.1rem;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.15);
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+        }
+
+        .product-image {
+            height: 200px;
+            background: #f8f9fa;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.1);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: #ff4757;
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        .product-info {
+            padding: 1.5rem;
+        }
+
+        .product-category {
+            color: #999;
+            font-size: 0.85rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-name {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+
+        .product-rating {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+        }
+
+        .stars {
+            color: #ffd700;
+        }
+
+        .product-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .product-price {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        .add-to-cart {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 0.7rem 1.5rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: transform 0.3s;
+        }
+
+        .add-to-cart:hover {
+            transform: scale(1.05);
+        }
+
+        /* Cart Modal */
+        .cart-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 100%;
+            max-width: 400px;
+            height: 100vh;
+            background: white;
+            box-shadow: -5px 0 25px rgba(0,0,0,0.2);
+            z-index: 2000;
+            overflow-y: auto;
+        }
+
+        .cart-modal.active {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .cart-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background: rgba(0,0,0,0.5);
+            z-index: 1999;
+        }
+
+        .cart-overlay.active {
+            display: block;
+        }
+
+        .cart-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .close-cart {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        .cart-items {
+            flex: 1;
+            padding: 1.5rem;
+            overflow-y: auto;
+        }
+
+        .cart-item {
+            display: flex;
+            gap: 1rem;
+            padding: 1rem;
+            background: #f8f9fa;
+            border-radius: 10px;
+            margin-bottom: 1rem;
+        }
+
+        .cart-item-image {
+            width: 60px;
+            height: 60px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .cart-item-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .cart-item-info {
+            flex: 1;
+        }
+
+        .cart-item-name {
+            font-weight: bold;
+            margin-bottom: 0.3rem;
+        }
+
+        .cart-item-price {
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        .cart-item-controls {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .qty-btn {
+            background: #e9ecef;
+            border: none;
+            width: 25px;
+            height: 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .qty-btn:hover {
+            background: #dee2e6;
+        }
+
+        .remove-btn {
+            color: #ff4757;
+            background: none;
+            border: none;
+            cursor: pointer;
+            margin-left: auto;
+            font-size: 0.9rem;
+        }
+
+        .cart-footer {
+            padding: 1.5rem;
+            border-top: 2px solid #e9ecef;
+            background: #f8f9fa;
+        }
+
+        .cart-total {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .total-price {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        .checkout-btn {
+            width: 100%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 1rem;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .checkout-btn:hover {
+            transform: scale(1.02);
+        }
+
+        .empty-cart {
+            text-align: center;
+            padding: 3rem;
+            color: #999;
+        }
+
+        .empty-cart-icon {
+            font-size: 4rem;
+            opacity: 0.3;
+            margin-bottom: 1rem;
+        }
+
+        /* Login Modal */
+        .login-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background: rgba(0,0,0,0.7);
+            z-index: 3000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .login-modal.active {
+            display: flex;
+        }
+
+        .login-box {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            width: 90%;
+            max-width: 400px;
+            box-shadow: 0 10px 50px rgba(0,0,0,0.3);
+            position: relative;
+        }
+
+        .login-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .login-header h2 {
+            font-size: 2rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        .close-login {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: #999;
+        }
+
+        .close-login:hover {
+            color: #333;
+        }
+
+        .input-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .input-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: #333;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 0.8rem;
+            border: 2px solid #e9ecef;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .input-group input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 1rem;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .switch-mode {
+            text-align: center;
+            margin-top: 1rem;
+            color: #666;
+        }
+
+        .switch-mode a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .switch-mode a:hover {
+            text-decoration: underline;
+        }
+
+        /* Admin Dashboard */
+        .admin-dashboard {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background: #0a1929;
+            z-index: 3000;
+            overflow-y: auto;
+        }
+
+        .admin-dashboard.active {
+            display: flex;
+        }
+
+        .admin-layout {
+            display: flex;
+            width: 100%;
+            height: 100vh;
+        }
+
+        .admin-sidebar {
+            width: 280px;
+            background: #132f4c;
+            height: 100vh;
+            overflow-y: auto;
+            padding: 1.5rem;
+            border-right: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .admin-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: white;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .admin-menu-section {
+            margin-bottom: 1.5rem;
+        }
+
+        .admin-menu-title {
+            color: rgba(255,255,255,0.5);
+            font-size: 0.85rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            padding: 0.5rem;
+        }
+
+        .admin-menu-item {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 0.8rem 1rem;
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            border-radius: 8px;
+            margin-bottom: 0.3rem;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .admin-menu-item:hover {
+            background: rgba(102, 126, 234, 0.2);
+            color: white;
+        }
+
+        .admin-menu-item.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .admin-menu-item i {
+            font-size: 1.2rem;
+            width: 24px;
+        }
+
+        .admin-submenu {
+            margin-left: 2.2rem;
+            margin-top: 0.3rem;
+            display: none;
+        }
+
+        .admin-submenu.active {
+            display: block;
+        }
+
+        .admin-submenu-item {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 0.6rem 1rem;
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            border-radius: 6px;
+            margin-bottom: 0.2rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 0.95rem;
+        }
+
+        .admin-submenu-item:hover {
+            background: rgba(102, 126, 234, 0.15);
+            color: white;
+        }
+
+        .admin-content {
+            flex: 1;
+            overflow-y: auto;
+        }
+
+        .admin-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .admin-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 2rem;
+            border-radius: 15px;
+            color: white;
+            margin-bottom: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .admin-header h1 {
+            font-size: 2rem;
+        }
+
+        .close-admin {
+            background: rgba(255,255,255,0.2);
+            border: none;
+            color: white;
+            padding: 0.7rem 1.5rem;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .close-admin:hover {
+            background: rgba(255,255,255,0.3);
+        }
+
+        .admin-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .stat-card h3 {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-card .stat-value {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        .admin-section {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+
+        .admin-section h2 {
+            margin-bottom: 1.5rem;
+            color: #333;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .admin-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .admin-table th {
+            background: #f8f9fa;
+            padding: 1rem;
+            text-align: left;
+            font-weight: bold;
+            color: #666;
+            border-bottom: 2px solid #e9ecef;
+        }
+
+        .admin-table td {
+            padding: 1rem;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .admin-table tr:hover {
+            background: #f8f9fa;
+        }
+
+        .admin-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 0.7rem 1.5rem;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+
+        .admin-btn:hover {
+            opacity: 0.9;
+        }
+
+        .admin-btn.delete {
+            background: #ff4757;
+        }
+
+        .admin-btn.edit {
+            background: #ffa502;
+        }
+
+        .product-img-small {
+            width: 50px;
+            height: 50px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* PIN Modal */
+        .pin-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background: rgba(0,0,0,0.8);
+            z-index: 3500;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .pin-modal.active {
+            display: flex;
+        }
+
+        .pin-box {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            text-align: center;
+            max-width: 400px;
+            width: 90%;
+            box-shadow: 0 10px 50px rgba(0,0,0,0.3);
+        }
+
+        .pin-box h2 {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+
+        .pin-box p {
+            color: #666;
+            margin-bottom: 2rem;
+        }
+
+        .pin-input {
+            width: 100%;
+            padding: 1rem;
+            font-size: 1.5rem;
+            text-align: center;
+            border: 2px solid #e9ecef;
+            border-radius: 10px;
+            letter-spacing: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .pin-input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .pin-buttons {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .pin-btn {
+            flex: 1;
+            padding: 1rem;
+            border: none;
+            border-radius: 10px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .pin-btn.confirm {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .pin-btn.cancel {
+            background: #e9ecef;
+            color: #666;
+        }
+
+        .pin-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        /* Wallet System */
+        .wallet-display {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 0.5rem 1.2rem;
+            border-radius: 25px;
+            font-weight: bold;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-right: 1rem;
+            font-size: 0.95rem;
+        }
+
+        .wallet-icon {
+            font-size: 1.2rem;
+        }
+
+        .topup-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background: rgba(0,0,0,0.8);
+            z-index: 3500;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .topup-modal.active {
+            display: flex;
+        }
+
+        .topup-box {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            max-width: 450px;
+            width: 90%;
+            box-shadow: 0 10px 50px rgba(0,0,0,0.3);
+        }
+
+        .topup-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .topup-header h2 {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .topup-options {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .topup-option {
+            background: #f8f9fa;
+            border: 2px solid #e9ecef;
+            padding: 1.5rem;
+            border-radius: 15px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .topup-option:hover {
+            border-color: #667eea;
+            background: #f0f4ff;
+        }
+
+        .topup-option.selected {
+            border-color: #667eea;
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+        }
+
+        .topup-amount {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 0.3rem;
+        }
+
+        .topup-bonus {
+            font-size: 0.85rem;
+            color: #28a745;
+            font-weight: bold;
+        }
+
+        .custom-amount {
+            margin-bottom: 1.5rem;
+        }
+
+        .custom-amount input {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #e9ecef;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            text-align: center;
+        }
+
+        .custom-amount input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .topup-buttons {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .topup-btn {
+            flex: 1;
+            padding: 1rem;
+            border: none;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .topup-btn.confirm {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .topup-btn.cancel {
+            background: #e9ecef;
+            color: #666;
+        }
+
+        .topup-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .transaction-history {
+            max-height: 200px;
+            overflow-y: auto;
+            margin-top: 1rem;
+            padding: 1rem;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+
+        .transaction-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .transaction-item:last-child {
+            border-bottom: none;
+        }
+
+        .transaction-type {
+            font-weight: 500;
+        }
+
+        .transaction-amount {
+            font-weight: bold;
+        }
+
+        .transaction-amount.positive {
+            color: #28a745;
+        }
+
+        .transaction-amount.negative {
+            color: #dc3545;
+        }
+
+        /* Category Filter */
+        .category-filter {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+
+        .category-btn {
+            background: white;
+            color: #667eea;
+            border: 2px solid #667eea;
+            padding: 0.7rem 1.5rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .category-btn:hover {
+            background: #667eea;
+            color: white;
+        }
+
+        .category-btn.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-color: transparent;
+        }
+
+        .featured-badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: #ffd700;
+            color: #333;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            box-shadow: 0 2px 10px rgba(255, 215, 0, 0.5);
+        }
+
+        /* Settings Modal */
+        .settings-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background: rgba(0,0,0,0.8);
+            z-index: 3500;
+            justify-content: center;
+            align-items: center;
+            overflow-y: auto;
+        }
+
+        .settings-modal.active {
+            display: flex;
+        }
+
+        .settings-box {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            max-width: 500px;
+            width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 10px 50px rgba(0,0,0,0.3);
+        }
+
+        .settings-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .settings-header h2 {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .settings-section {
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .settings-section:last-child {
+            border-bottom: none;
+        }
+
+        .settings-section h3 {
+            color: #667eea;
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .setting-item {
+            margin-bottom: 1rem;
+        }
+
+        .setting-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: #333;
+        }
+
+        .setting-input {
+            width: 100%;
+            padding: 0.8rem;
+            border: 2px solid #e9ecef;
+            border-radius: 10px;
+            font-size: 1rem;
+        }
+
+        .setting-input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .save-settings-btn {
+            width: 100%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 1rem;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.3s;
+            margin-top: 1rem;
+        }
+
+        .save-settings-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .close-settings {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: #999;
+        }
+
+        .close-settings:hover {
+            color: #333;
+        }
+
+        /* Footer */
+        footer {
+            background: rgba(0,0,0,0.9);
+            color: white;
+            padding: 3rem 2rem;
+            margin-top: 4rem;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer-section h4 {
+            margin-bottom: 1rem;
+            color: #667eea;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: white;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-btn {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        .social-btn:hover {
+            background: #667eea;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: rgba(255,255,255,0.5);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .products-grid {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+
+            .cart-modal {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <img src="joy.png" alt="Logo">
+                </div>
+                <span>Up Shop 2025</span>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <!-- Login/User Section -->
+                <div id="authSection">
+                    <button class="login-btn" onclick="showLogin()">เข้าสู่ระบบ</button>
+                </div>
+
+                <button 
+                    class="cart-btn" 
+                    onclick="toggleCart()"
+                >
+                    🛒 ตะกร้า
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button 
+                    class="md:hidden p-2 hover:bg-gray-100 rounded-lg"
+                    onclick="toggleMenu()"
+                >
+                    ☰
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>ยกระดับการเล่นเกมด้วยโปรแกรมคุณภาพ</h1>
+            <p>จาก UP SHOP 2025 - ร้านค้าออนไนน์ที่คุณไว้วางใจ</p>
+            <button class="cta-btn" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">
+                เริ่มช้อปเลย 🚀
+            </button>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <div class="container">
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-icon">🚚</div>
+                <h3>จัดส่งรวดเร็ว</h3>
+                <p>ส่งของไวภายใน 24 ชั่วโมง</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💳</div>
+                <h3>ชำระเงินปลอดภัย</h3>
+                <p>รองรับทุกช่องทางการชำระ</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⭐</div>
+                <h3>สินค้าคุณภาพ</h3>
+                <p>รับประกันความพึงพอใจ 100%</p>
+            </div>
+        </div>
+
+        <!-- Products -->
+        <section id="products">
+            <h2 class="section-title">สินค้าแนะนำ</h2>
+            <p class="section-subtitle">คัดสรรสินค้าคุณภาพมาให้คุณแล้ว</p>
+            
+            <!-- Category Filter -->
+            <div class="category-filter">
+                <button class="category-btn active" onclick="filterCategory('ทั้งหมด')">ทั้งหมด</button>
+                <button class="category-btn" onclick="filterCategory('โปรแกรมเกม')">โปรแกรมเกม</button>
+                <button class="category-btn" onclick="filterCategory('สตรีมมิ่ง')">สตรีมมิ่ง</button>
+                <button class="category-btn" onclick="filterCategory('โปรแกรมเสียง')">โปรแกรมเสียง</button>
+                <button class="category-btn" onclick="filterCategory('อัดวิดีโอ')">อัดวิดีโอ</button>
+                <button class="category-btn" onclick="filterCategory('ตกแต่ง')">ตกแต่ง</button>
+            </div>
+            
+            <div class="products-grid" id="productsGrid"></div>
+        </section>
+    </div>
+
+    <!-- Cart Modal -->
+    <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-header">
+            <h3>ตะกร้าสินค้า (<span id="cartItemCount">0</span>)</h3>
+            <button class="close-cart" onclick="toggleCart()">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart">
+                <div class="empty-cart-icon">🛒</div>
+                <p>ตะกร้าสินค้าว่างเปล่า</p>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-total">
+                <span>ยอดรวม:</span>
+                <span class="total-price" id="totalPrice">฿0</span>
+            </div>
+            <button class="checkout-btn" onclick="checkout()">ชำระเงิน</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>เกี่ยวกับเรา</h4>
+                <p>Up Shop 2025 ร้านค้าออนไลน์คุณภาพ มีสินค้าหลากหลายให้คุณเลือกช้อป</p>
+                <div class="social-links">
+                    <a href="#" class="social-btn">f</a>
+                    <a href="#" class="social-btn">📷</a>
+                    <a href="#" class="social-btn">📞</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>เมนู</h4>
+                <ul>
+                    <li><a href="#home">หน้าแรก</a></li>
+                    <li><a href="#products">สินค้า</a></li>
+                    <li><a href="#about">เกี่ยวกับเรา</a></li>
+                    <li><a href="#contact">ติดต่อเรา</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>ช่วยเหลือ</h4>
+                <ul>
+                    <li><a href="#">วิธีการสั่งซื้อ</a></li>
+                    <li><a href="#">การจัดส่ง</a></li>
+                    <li><a href="#">นโยบายคืนสินค้า</a></li>
+                    <li><a href="#">คำถามที่พบบ่อย</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>ติดต่อเรา</h4>
+                <ul>
+                    <li>📞 Tel: 02-XXX-XXXX</li>
+                    <li>📧 Email: info@upshop2025.com</li>
+                    <li>📍 Bangkok, Thailand</li>
+                    <li>⏰ จันทร์-ศุกร์ 9:00-18:00</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Up Shop 2025. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="login-modal" id="loginModal">
+        <div class="login-box">
+            <button class="close-login" onclick="closeLogin()">✕</button>
+            <div class="login-header">
+                <h2 id="loginTitle">เข้าสู่ระบบ</h2>
+                <p id="loginSubtitle">ยินดีต้อนรับกลับมา!</p>
+            </div>
+            <form id="loginForm" onsubmit="handleAuth(event)">
+                <div class="input-group">
+                    <label>ชื่อผู้ใช้/อีเมล</label>
+                    <input type="text" id="email" placeholder="admin หรือ your@email.com" required>
+                </div>
+                <div class="input-group">
+                    <label>รหัสผ่าน</label>
+                    <input type="password" id="password" placeholder="••••••••" required>
+                </div>
+                <div class="input-group" id="nameGroup" style="display: none;">
+                    <label>ชื่อผู้ใช้</label>
+                    <input type="text" id="username" placeholder="ชื่อของคุณ">
+                </div>
+                <button type="submit" class="submit-btn" id="submitBtn">เข้าสู่ระบบ</button>
+                <div class="switch-mode">
+                    <span id="switchText">ยังไม่มีบัญชี? </span>
+                    <a href="#" onclick="toggleAuthMode(event)" id="switchLink">สมัครสมาชิก</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Admin Dashboard -->
+    <div class="admin-dashboard" id="adminDashboard">
+        <div class="admin-layout">
+            <!-- Sidebar -->
+            <div class="admin-sidebar">
+                <div class="admin-logo">
+                    <div style="width: 35px; height: 35px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold;">U</div>
+                    <span>Up Shop 2025</span>
+                </div>
+
+                <button class="admin-menu-item" onclick="showAdminHome()">
+                    🏠 หน้าแรก
+                </button>
+
+                <div class="admin-menu-section">
+                    <div class="admin-menu-title">📦 รายงานการเงิน</div>
+                    <button class="admin-menu-item" onclick="location.reload()">
+                        📊 รายงานการเงิน
+                    </button>
+                </div>
+
+                <div class="admin-menu-section">
+                    <div class="admin-menu-title">💼 จัดการสินค้า</div>
+                    <button class="admin-menu-item" onclick="toggleSubmenu('product-menu')">
+                        📦 จัดการสินค้า
+                        <span style="margin-left: auto;">▼</span>
+                    </button>
+                    <div class="admin-submenu" id="product-menu">
+                        <button class="admin-submenu-item" onclick="showProductCategories()">🏷️ จัดการหมวดหมู่</button>
+                        <button class="admin-submenu-item" onclick="showProductList()">📦 จัดการสินค้า</button>
+                        <button class="admin-submenu-item" onclick="showOrders()">📋 จัดการออเดอร์</button>
+                        <button class="admin-submenu-item" onclick="showInstallment()">📅 จัดการการผ่อน</button>
+                        <button class="admin-submenu-item" onclick="showClaims()">⚠️ จัดการเคลมสินค้า</button>
+                        <button class="admin-submenu-item" onclick="showReviews()">💬 จัดการรีวิว</button>
+                        <button class="admin-submenu-item" onclick="showTags()">💬 จัดการแทก</button>
+                        <button class="admin-submenu-item" onclick="showMiniGames()">🎮 จัดการมินิเกม</button>
+                        <button class="admin-submenu-item" onclick="showGameHistory()">🔄 ประวัติการเล่นมินิเกม</button>
+                    </div>
+                </div>
+
+                <div class="admin-menu-section">
+                    <div class="admin-menu-title">👥 จัดการผู้ใช้</div>
+                    <button class="admin-menu-item" onclick="toggleSubmenu('user-menu')">
+                        👥 จัดการผู้ใช้
+                        <span style="margin-left: auto;">▼</span>
+                    </button>
+                    <div class="admin-submenu" id="user-menu">
+                        <button class="admin-submenu-item" onclick="showUsers()">👤 จัดการผู้ใช้งาน</button>
+                        <button class="admin-submenu-item" onclick="showRanks()">⭐ จัดการยศ</button>
+                    </div>
+                </div>
+
+                <div class="admin-menu-section">
+                    <div class="admin-menu-title">📊 รายงาน</div>
+                    <button class="admin-menu-item" onclick="toggleSubmenu('report-menu')">
+                        📊 รายงาน
+                        <span style="margin-left: auto;">▼</span>
+                    </button>
+                    <div class="admin-submenu" id="report-menu">
+                        <button class="admin-submenu-item" onclick="showOverview()">📈 ภาพรวมระบบ</button>
+                        <button class="admin-submenu-item" onclick="showSalesReport()">🛒 รายงานยอดขาย</button>
+                        <button class="admin-submenu-item" onclick="showProductPerformance()">📦 ประสิทธิภาพสินค้า</button>
+                        <button class="admin-submenu-item" onclick="showUserActivity()">👥 กิจกรรมผู้ใช้</button>
+                        <button class="admin-submenu-item" onclick="showTopupReport()">💰 รายงานเติมเงิน</button>
+                    </div>
+                </div>
+
+                <div class="admin-menu-section">
+                    <div class="admin-menu-title">🎫 จัดการโค้ด</div>
+                    <button class="admin-menu-item" onclick="toggleSubmenu('code-menu')">
+                        🎫 จัดการโค้ด
+                        <span style="margin-left: auto;">▼</span>
+                    </button>
+                    <div class="admin-submenu" id="code-menu">
+                        <button class="admin-submenu-item" onclick="showCodes()">🎫 จัดการโค้ด</button>
+                    </div>
+                </div>
+
+                <div class="admin-menu-section">
+                    <div class="admin-menu-title">⚙️ การตั้งค่า</div>
+                    <button class="admin-menu-item" onclick="showSettings()">
+                        ⚙️ การตั้งค่า
+                    </button>
+                </div>
+
+                <button class="admin-menu-item" onclick="closeAdmin()" style="margin-top: 2rem; background: rgba(255,69,87,0.2); color: #ff4557;">
+                    ❌ ปิด Dashboard
+                </button>
+            </div>
+
+            <!-- Content Area -->
+            <div class="admin-content">
+                <div class="admin-container" id="adminContentArea">
+            <div class="admin-header">
+                <h1>🔧 Admin Dashboard</h1>
+                <div>
+                    <button class="admin-btn" style="margin-right: 1rem;" onclick="showSettings()">⚙️ ตั้งค่า</button>
+                    <button class="close-admin" onclick="closeAdmin()">ปิด Dashboard</button>
+                </div>
+            </div>
+
+            <div class="admin-stats">
+                <div class="stat-card">
+                    <h3>สินค้าทั้งหมด</h3>
+                    <div class="stat-value" id="totalProducts">6</div>
+                </div>
+                <div class="stat-card">
+                    <h3>คำสั่งซื้อวันนี้</h3>
+                    <div class="stat-value">12</div>
+                </div>
+                <div class="stat-card">
+                    <h3>ยอดขายวันนี้</h3>
+                    <div class="stat-value">฿15,840</div>
+                </div>
+                <div class="stat-card">
+                    <h3>สมาชิก</h3>
+                    <div class="stat-value">248</div>
+                </div>
+            </div>
+
+            <div class="admin-section">
+                <h2>
+                    จัดการสินค้า
+                    <button class="admin-btn" onclick="addProduct()">+ เพิ่มสินค้าใหม่</button>
+                </h2>
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>รูปภาพ</th>
+                            <th>ชื่อสินค้า</th>
+                            <th>หมวดหมู่</th>
+                            <th>ราคา</th>
+                            <th>คะแนน</th>
+                            <th>การจัดการ</th>
+                        </tr>
+                    </thead>
+                    <tbody id="adminProductList">
+                    </tbody>
+                </table>
+            </div>
+        </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PIN Modal -->
+    <div class="pin-modal" id="pinModal">
+        <div class="pin-box">
+            <h2>🔐 ยืนยันตัวตน</h2>
+            <p>กรุณาใส่รหัส PIN 6 หลักเพื่อเข้าสู่ Dashboard</p>
+            <input 
+                type="password" 
+                class="pin-input" 
+                id="pinInput" 
+                maxlength="6" 
+                placeholder="••••••"
+                autocomplete="off"
+            >
+            <div class="pin-buttons">
+                <button class="pin-btn cancel" onclick="closePinModal()">ยกเลิก</button>
+                <button class="pin-btn confirm" onclick="verifyPin()">ยืนยัน</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Top-up Modal -->
+    <div class="topup-modal" id="topupModal">
+        <div class="topup-box">
+            <div class="topup-header">
+                <h2>💰 เติมเงิน</h2>
+                <p style="color: #666;">ยอดเงินปัจจุบัน: <strong style="color: #667eea;">฿<span id="currentBalance">0</span></strong></p>
+            </div>
+            
+            <div class="topup-options">
+                <div class="topup-option" onclick="selectTopupAmount(500, this)">
+                    <div class="topup-amount">฿500</div>
+                    <div class="topup-bonus">+฿0</div>
+                </div>
+                <div class="topup-option" onclick="selectTopupAmount(1000, this)">
+                    <div class="topup-amount">฿1,000</div>
+                    <div class="topup-bonus">+฿100</div>
+                </div>
+                <div class="topup-option" onclick="selectTopupAmount(2000, this)">
+                    <div class="topup-amount">฿2,000</div>
+                    <div class="topup-bonus">+฿300</div>
+                </div>
+                <div class="topup-option" onclick="selectTopupAmount(5000, this)">
+                    <div class="topup-amount">฿5,000</div>
+                    <div class="topup-bonus">+฿1,000</div>
+                </div>
+            </div>
+
+            <div class="custom-amount">
+                <input 
+                    type="number" 
+                    id="customAmount" 
+                    placeholder="หรือระบุจำนวนเงิน (ขั้นต่ำ ฿100)"
+                    min="100"
+                >
+            </div>
+
+            <div class="topup-buttons">
+                <button class="topup-btn cancel" onclick="closeTopup()">ยกเลิก</button>
+                <button class="topup-btn confirm" onclick="confirmTopup()">เติมเงิน</button>
+            </div>
+
+            <div style="text-align: center; margin-top: 1rem; color: #666; font-size: 0.9rem;">
+                <p><strong>โบนัส:</strong> 1,000฿ (+10%) | 2,000฿ (+15%) | 5,000฿ (+20%)</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Settings Modal -->
+    <div class="settings-modal" id="settingsModal">
+        <div class="settings-box">
+            <button class="close-settings" onclick="closeSettings()">✕</button>
+            <div class="settings-header">
+                <h2>⚙️ ตั้งค่าระบบ</h2>
+                <p style="color: #666;">จัดการข้อมูล Admin และระบบ</p>
+            </div>
+
+            <div class="settings-section">
+                <h3>🔐 ข้อมูลเข้าสู่ระบบ Admin</h3>
+                <div class="setting-item">
+                    <label class="setting-label">ชื่อผู้ใช้ Admin</label>
+                    <input type="text" class="setting-input" id="newAdminUsername" placeholder="admin">
+                </div>
+                <div class="setting-item">
+                    <label class="setting-label">รหัสผ่านใหม่</label>
+                    <input type="password" class="setting-input" id="newAdminPassword" placeholder="••••••">
+                </div>
+            </div>
+
+            <div class="settings-section">
+                <h3>🔢 รหัส PIN Dashboard</h3>
+                <div class="setting-item">
+                    <label class="setting-label">รหัส PIN 6 หลัก</label>
+                    <input type="password" class="setting-input" id="newAdminPin" maxlength="6" placeholder="••••••">
+                </div>
+            </div>
+
+            <button class="save-settings-btn" onclick="saveSettings()">💾 บันทึกการตั้งค่า</button>
+        </div>
+    </div>
+
+    <script>
+        // Products Data
+        const products = [
+            { id: 1, name: 'Gaming Booster Pro', price: 1290, image: 'joy.png', category: 'โปรแกรมเกม', rating: 4.8, badge: 'ขายดี', featured: true },
+            { id: 2, name: 'FPS Optimizer Plus', price: 990, image: 'joy.png', category: 'โปรแกรมเกม', rating: 4.7, badge: 'NEW', featured: false },
+            { id: 3, name: 'Stream Master Suite', price: 1590, image: 'joy.png', category: 'สตรีมมิ่ง', rating: 4.9, badge: 'HOT', featured: true },
+            { id: 4, name: 'Voice Changer Pro', price: 790, image: 'joy.png', category: 'โปรแกรมเสียง', rating: 4.6, badge: '', featured: false },
+            { id: 5, name: 'Screen Recorder HD', price: 890, image: 'joy.png', category: 'อัดวิดีโอ', rating: 4.5, badge: '', featured: false },
+            { id: 6, name: 'RGB Controller Max', price: 690, image: 'joy.png', category: 'ตกแต่ง', rating: 4.7, badge: 'ขายดี', featured: true },
+        ];
+
+        let cart = [];
+        let isLoginMode = true;
+        let currentUser = null;
+        let isAdmin = false;
+        let userWallets = {}; // Store user wallets
+        let transactions = {}; // Store transaction history
+        let selectedCategory = 'ทั้งหมด';
+        
+        // Admin credentials
+        let adminCredentials = {
+            username: 'admin',
+            password: '22222',
+            pin: '222222'
+        };
+
+        // Check if user is logged in
+        function checkAuth() {
+            const user = getUserData();
+            if (user) {
+                currentUser = user;
+                updateAuthUI();
+            }
+        }
+
+        // Get user data from memory
+        function getUserData() {
+            // In a real app, this would check a session or token
+            return currentUser;
+        }
+
+        // Show login modal
+        function showLogin() {
+            document.getElementById('loginModal').classList.add('active');
+        }
+
+        // Close login modal
+        function closeLogin() {
+            document.getElementById('loginModal').classList.remove('active');
+        }
+
+        // Toggle between login and register
+        function toggleAuthMode(e) {
+            e.preventDefault();
+            isLoginMode = !isLoginMode;
+            
+            const title = document.getElementById('loginTitle');
+            const subtitle = document.getElementById('loginSubtitle');
+            const submitBtn = document.getElementById('submitBtn');
+            const nameGroup = document.getElementById('nameGroup');
+            const switchText = document.getElementById('switchText');
+            const switchLink = document.getElementById('switchLink');
+            
+            if (isLoginMode) {
+                title.textContent = 'เข้าสู่ระบบ';
+                subtitle.textContent = 'ยินดีต้อนรับกลับมา!';
+                submitBtn.textContent = 'เข้าสู่ระบบ';
+                nameGroup.style.display = 'none';
+                switchText.textContent = 'ยังไม่มีบัญชี? ';
+                switchLink.textContent = 'สมัครสมาชิก';
+            } else {
+                title.textContent = 'สมัครสมาชิก';
+                subtitle.textContent = 'สร้างบัญชีใหม่';
+                submitBtn.textContent = 'สมัครสมาชิก';
+                nameGroup.style.display = 'block';
+                switchText.textContent = 'มีบัญชีแล้ว? ';
+                switchLink.textContent = 'เข้าสู่ระบบ';
+            }
+        }
+
+        // Handle login/register
+        function handleAuth(e) {
+            e.preventDefault();
+            
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const username = document.getElementById('username').value;
+            
+            // Check for admin login
+            if (email === adminCredentials.username && password === adminCredentials.password) {
+                currentUser = {
+                    email: 'admin',
+                    name: 'Admin',
+                    isAdmin: true
+                };
+                isAdmin = true;
+                showNotification('ยินดีต้อนรับ Admin! 👑');
+                updateAuthUI();
+                closeLogin();
+                document.getElementById('loginForm').reset();
+                // Don't automatically show dashboard, just login
+                return;
+            }
+            
+            if (isLoginMode) {
+                // Login
+                currentUser = {
+                    email: email,
+                    name: email.split('@')[0],
+                    isAdmin: false
+                };
+                showNotification('เข้าสู่ระบบสำเร็จ! 🎉');
+            } else {
+                // Register
+                currentUser = {
+                    email: email,
+                    name: username || email.split('@')[0],
+                    isAdmin: false
+                };
+                showNotification('สมัครสมาชิกสำเร็จ! 🎉');
+            }
+            
+            updateAuthUI();
+            closeLogin();
+            document.getElementById('loginForm').reset();
+        }
+
+        // Update auth UI
+        function updateAuthUI() {
+            const authSection = document.getElementById('authSection');
+            
+            if (currentUser) {
+                const wallet = getUserWallet();
+                const adminBadge = currentUser.isAdmin ? '<span style="background: #ffd700; color: #333; padding: 0.2rem 0.5rem; border-radius: 10px; font-size: 0.7rem; margin-left: 0.5rem;">ADMIN</span>' : '';
+                authSection.innerHTML = `
+                    <div class="user-info">
+                        ${!currentUser.isAdmin ? `<div class="wallet-display" onclick="showTopup()">
+                            <span class="wallet-icon">💰</span>
+                            <span>฿${wallet.toLocaleString()}</span>
+                        </div>` : ''}
+                        <div class="user-avatar">${currentUser.name.charAt(0).toUpperCase()}</div>
+                        <span style="display: none; font-weight: 500;" class="md:inline">${currentUser.name}${adminBadge}</span>
+                        ${currentUser.isAdmin ? '<button class="admin-btn" style="margin-right: 0.5rem; padding: 0.5rem 1rem; font-size: 0.9rem;" onclick="showAdminDashboard()">📊 Dashboard</button>' : ''}
+                        <button class="logout-btn" onclick="logout()">ออกจากระบบ</button>
+                    </div>
+                `;
+            } else {
+                authSection.innerHTML = `
+                    <button class="login-btn" onclick="showLogin()">เข้าสู่ระบบ</button>
+                `;
+            }
+        }
+
+        // Wallet Functions
+        function getUserWallet() {
+            if (!currentUser) return 0;
+            if (!userWallets[currentUser.email]) {
+                userWallets[currentUser.email] = 1000; // Default starting balance
+            }
+            return userWallets[currentUser.email];
+        }
+
+        function updateWallet(amount) {
+            if (!currentUser) return false;
+            if (!userWallets[currentUser.email]) {
+                userWallets[currentUser.email] = 1000;
+            }
+            userWallets[currentUser.email] += amount;
+            updateAuthUI();
+            return true;
+        }
+
+        function addTransaction(type, amount, description) {
+            if (!currentUser) return;
+            if (!transactions[currentUser.email]) {
+                transactions[currentUser.email] = [];
+            }
+            transactions[currentUser.email].unshift({
+                type: type,
+                amount: amount,
+                description: description,
+                date: new Date().toLocaleString('th-TH')
+            });
+        }
+
+        function showTopup() {
+            if (!currentUser || currentUser.isAdmin) return;
+            const wallet = getUserWallet();
+            document.getElementById('currentBalance').textContent = wallet.toLocaleString();
+            document.getElementById('topupModal').classList.add('active');
+        }
+
+        function closeTopup() {
+            document.getElementById('topupModal').classList.remove('active');
+            document.querySelectorAll('.topup-option').forEach(opt => opt.classList.remove('selected'));
+            document.getElementById('customAmount').value = '';
+        }
+
+        function selectTopupAmount(amount, element) {
+            document.querySelectorAll('.topup-option').forEach(opt => opt.classList.remove('selected'));
+            element.classList.add('selected');
+            document.getElementById('customAmount').value = amount;
+        }
+
+        function confirmTopup() {
+            const amount = parseInt(document.getElementById('customAmount').value);
+            
+            if (!amount || amount < 1) {
+                showNotification('กรุณาระบุจำนวนเงิน! ⚠️');
+                return;
+            }
+
+            if (amount < 100) {
+                showNotification('จำนวนเงินขั้นต่ำ 100 บาท! ⚠️');
+                return;
+            }
+
+            // Add bonus for larger amounts
+            let bonus = 0;
+            if (amount >= 5000) bonus = amount * 0.2;
+            else if (amount >= 2000) bonus = amount * 0.15;
+            else if (amount >= 1000) bonus = amount * 0.1;
+
+            const totalAmount = amount + bonus;
+            updateWallet(totalAmount);
+            addTransaction('topup', totalAmount, `เติมเงิน ฿${amount.toLocaleString()}${bonus > 0 ? ' + โบนัส ฿' + bonus.toLocaleString() : ''}`);
+            
+            showNotification(`เติมเงินสำเร็จ! +฿${totalAmount.toLocaleString()} 💰`);
+            closeTopup();
+        }
+
+        // Logout
+        function logout() {
+            currentUser = null;
+            isAdmin = false;
+            updateAuthUI();
+            closeAdmin();
+            showNotification('ออกจากระบบแล้ว');
+        }
+
+        // Toggle mobile menu
+        function toggleMenu() {
+            // Mobile menu toggle logic
+        }
+
+        // Admin Dashboard Functions
+        function showAdminDashboard() {
+            if (!currentUser || !currentUser.isAdmin) {
+                showNotification('คุณไม่มีสิทธิ์เข้าถึง! ⛔');
+                return;
+            }
+            // Show PIN modal instead of directly opening dashboard
+            document.getElementById('pinModal').classList.add('active');
+            document.getElementById('pinInput').value = '';
+            document.getElementById('pinInput').focus();
+        }
+
+        function showAdminHome() {
+            const contentArea = document.getElementById('adminContentArea');
+            contentArea.innerHTML = `
+                <div class="admin-header">
+                    <h1>🔧 Admin Dashboard</h1>
+                    <div>
+                        <button class="admin-btn" style="margin-right: 1rem;" onclick="showSettings()">⚙️ ตั้งค่า</button>
+                    </div>
+                </div>
+
+                <div class="admin-stats">
+                    <div class="stat-card">
+                        <h3>สินค้าทั้งหมด</h3>
+                        <div class="stat-value" id="totalProducts">${products.length}</div>
+                    </div>
+                    <div class="stat-card">
+                        <h3>คำสั่งซื้อวันนี้</h3>
+                        <div class="stat-value">12</div>
+                    </div>
+                    <div class="stat-card">
+                        <h3>ยอดขายวันนี้</h3>
+                        <div class="stat-value">฿15,840</div>
+                    </div>
+                    <div class="stat-card">
+                        <h3>สมาชิก</h3>
+                        <div class="stat-value">248</div>
+                    </div>
+                </div>
+
+                <div class="admin-section">
+                    <h2>
+                        จัดการสินค้า
+                        <button class="admin-btn" onclick="addProduct()">+ เพิ่มสินค้าใหม่</button>
+                    </h2>
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>รูปภาพ</th>
+                                <th>ชื่อสินค้า</th>
+                                <th>หมวดหมู่</th>
+                                <th>ราคา</th>
+                                <th>คะแนน</th>
+                                <th>การจัดการ</th>
+                            </tr>
+                        </thead>
+                        <tbody id="adminProductList">
+                        </tbody>
+                    </table>
+                </div>
+            `;
+            loadAdminProducts();
+        }
+
+        function toggleSubmenu(menuId) {
+            const submenu = document.getElementById(menuId);
+            submenu.classList.toggle('active');
+        }
+
+        // Placeholder functions for menu items
+        function showProductCategories() {
+            const contentArea = document.getElementById('adminContentArea');
+            contentArea.innerHTML = `
+                <div class="admin-header"><h1>🏷️ จัดการหมวดหมู่</h1></div>
+                <div class="admin-section"><p style="text-align: center; padding: 3rem; color: rgba(255,255,255,0.5);">ฟีเจอร์นี้กำลังพัฒนา...</p></div>
+            `;
+        }
+
+        function showProductList() { showAdminHome(); }
+        function showOrders() {
+            const contentArea = document.getElementById('adminContentArea');
+            contentArea.innerHTML = `
+                <div class="admin-header"><h1>📋 จัดการออเดอร์</h1></div>
+                <div class="admin-section"><p style="text-align: center; padding: 3rem; color: rgba(255,255,255,0.5);">ฟีเจอร์นี้กำลังพัฒนา...</p></div>
+            `;
+        }
+        function showInstallment() {
+            const contentArea = document.getElementById('adminContentArea');
+            contentArea.innerHTML = `
+                <div class="admin-header"><h1>📅 จัดการการผ่อน</h1></div>
+                <div class="admin-section"><p style="text-align: center; padding: 3rem; color: rgba(255,255,255,0.5);">ฟีเจอร์นี้กำลังพัฒนา...</p></div>
+            `;
+        }
+        function showClaims() {
+            const contentArea = document.getElementById('adminContentArea');
+            contentArea.innerHTML = `
+                <div class="admin-header"><h1>⚠️ จัดการเคลมสินค้า</h1></div>
+                <div class="admin-section"><p style="text-align: center; padding: 3rem; color: rgba(255,255,255,0.5);">ฟีเจอร์นี้กำลังพัฒนา...</p></div>
+            `;
+        }
+        function showReviews() {
+            const contentArea = document.getElementById('adminContentArea');
+            contentArea.innerHTML = `
+                <div class="admin-header"><h1>💬 จัดการรีวิว</h1></div>
+                <div class="admin-section"><p style="text-align: center; padding: 3rem; color: rgba(255,255,255,0.5);">ฟีเจอร์นี้กำลังพัฒนา...</p></div>
+            `;
+        }
+        function showTags() {
+            const contentArea = document.getElementById('adminContentArea');
+            contentArea.innerHTML = `
+                <div class="admin-header"><h1>💬 จัดการแทก</h1></div>
+                <div class="admin-section"><p style="text-align: center; padding: 3rem; color: rgba(255,255,255,0.5);">ฟีเจอร์นี้กำลังพัฒนา...</p></div>
+            `;
+        }
+        function showMiniGames() {
+            const contentArea = document.getElementById('adminContentArea');
+            contentArea.innerHTML = `
+                <div class="admin-header"><h1>🎮 จัดการมินิเกม</h1></div>
+                <div class="admin-section"><p style="text-align: center; padding: 3rem; color: rgba(255,255,255,0.5);">ฟีเจอร์นี้กำลังพัฒนา...</p></div>
+            `;
+        }
+        function showGameHistory() {
+            const contentArea = document.getElementById('adminContentArea');
+            contentArea.innerHTML = `
+                <div class="admin-header"><h1>🔄 ประวัติการเล่นมินิเกม</h1></div>
+                <div class="admin-section"><p style="text-align: center; padding: 3rem; color: rgba(255,255,255,0.5);">ฟีเจอร์นี้กำลังพัฒนา...</p></div>
+            `;
+        }
+        function showUsers() {
+            const contentArea = document.getElementById('adminContentArea');
+            contentArea.innerHTML = `
+                <div class="admin-header"><h1>👤 จัดการผู้ใช้งาน</h1></div>
+                <div class="admin-section"><p style="text-align: center; padding: 3rem; color: rgba(255,255,255,0.5);">ฟีเจอร์นี้กำลังพัฒนา...</p></div>
+            `;
+        }
+        function showRanks() {
+            const contentArea = document.getElementById('adminContentArea');
+            contentArea.innerHTML = `
+                <div class="admin-header"><h1>⭐ จัดการยศ</h1></div>
+                <div class="admin-section"><p style="text-align: center; padding: 3rem; color: rgba(255,255,255,0.5);">ฟีเจอร์นี้กำลังพัฒนา...</p></div>
+            `;
+        }
+        function showOverview() {
+            const contentArea = document.getElementById('adminContentArea');
+            contentArea.innerHTML = `
+                <div class="admin-header"><h1>📈 ภาพรวมระบบ</h1></div>
+                <div class="admin-section"><p style="text-align: center; padding: 3rem; color: rgba(255,255,255,0.5);">ฟีเจอร์นี้กำลังพัฒนา...</p></div>
+            `;
+        }
+        function showSalesReport() {
+            const contentArea = document.getElementById('adminContentArea');
+            contentArea.innerHTML = `
+                <div class="admin-header"><h1>🛒 รายงานยอดขาย</h1></div>
+                <div class="admin-section"><p style="text-align: center; padding: 3rem; color: rgba(255,255,255,0.5);">ฟีเจอร์นี้กำลังพัฒนา...</p></div>
+            `;
+        }
+        function showProductPerformance() {
+            const contentArea = document.getElementById('adminContentArea');
+            contentArea.innerHTML = `
+                <div class="admin-header"><h1>📦 ประสิทธิภาพสินค้า</h1></div>
+                <div class="admin-section"><p style="text-align: center; padding: 3rem; color: rgba(255,255,255,0.5);">ฟีเจอร์นี้กำลังพัฒนา...</p></div>
+            `;
+        }
+        function showUserActivity() {
+            const contentArea = document.getElementById('adminContentArea');
+            contentArea.innerHTML = `
+                <div class="admin-header"><h1>👥 กิจกรรมผู้ใช้</h1></div>
+                <div class="admin-section"><p style="text-align: center; padding: 3rem; color: rgba(255,255,255,0.5);">ฟีเจอร์นี้กำลังพัฒนา...</p></div>
+            `;
+        }
+        function showTopupReport() {
+            const contentArea = document.getElementById('adminContentArea');
+            contentArea.innerHTML = `
+                <div class="admin-header"><h1>💰 รายงานเติมเงิน</h1></div>
+                <div class="admin-section"><p style="text-align: center; padding: 3rem; color: rgba(255,255,255,0.5);">ฟีเจอร์นี้กำลังพัฒนา...</p></div>
+            `;
+        }
+        function showCodes() {
+            const contentArea = document.getElementById('adminContentArea');
+            contentArea.innerHTML = `
+                <div class="admin-header"><h1>🎫 จัดการโค้ด</h1></div>
+                <div class="admin-section"><p style="text-align: center; padding: 3rem; color: rgba(255,255,255,0.5);">ฟีเจอร์นี้กำลังพัฒนา...</p></div>
+            `;
+        }
+
+        function closePinModal() {
+            document.getElementById('pinModal').classList.remove('active');
+            document.getElementById('pinInput').value = '';
+        }
+
+        function verifyPin() {
+            const pin = document.getElementById('pinInput').value;
+            
+            if (pin === adminCredentials.pin) {
+                closePinModal();
+                document.getElementById('adminDashboard').classList.add('active');
+                showAdminHome(); // Show home page
+                showNotification('เข้าสู่ Dashboard สำเร็จ! 🎉');
+            } else {
+                showNotification('รหัส PIN ไม่ถูกต้อง! ⛔');
+                document.getElementById('pinInput').value = '';
+                document.getElementById('pinInput').focus();
+            }
+        }
+
+        // Allow Enter key to verify PIN
+        document.addEventListener('DOMContentLoaded', function() {
+            const pinInput = document.getElementById('pinInput');
+            if (pinInput) {
+                pinInput.addEventListener('keypress', function(e) {
+                    if (e.key === 'Enter') {
+                        verifyPin();
+                    }
+                });
+            }
+        });
+
+        function closeAdmin() {
+            document.getElementById('adminDashboard').classList.remove('active');
+        }
+
+        function loadAdminProducts() {
+            const productList = document.getElementById('adminProductList');
+            productList.innerHTML = products.map(product => `
+                <tr>
+                    <td><img src="${product.image}" class="product-img-small" alt="${product.name}"></td>
+                    <td><strong>${product.name}</strong></td>
+                    <td>${product.category}</td>
+                    <td>฿${product.price.toLocaleString()}</td>
+                    <td>⭐ ${product.rating}</td>
+                    <td>
+                        <button class="admin-btn edit" onclick="editProduct(${product.id})">แก้ไข</button>
+                        <button class="admin-btn delete" onclick="deleteProduct(${product.id})">ลบ</button>
+                    </td>
+                </tr>
+            `).join('');
+            
+            document.getElementById('totalProducts').textContent = products.length;
+        }
+
+        function addProduct() {
+            const name = prompt('ชื่อสินค้า:');
+            if (!name) return;
+            
+            const price = prompt('ราคา:');
+            if (!price) return;
+            
+            const category = prompt('หมวดหมู่:');
+            if (!category) return;
+            
+            const newProduct = {
+                id: products.length + 1,
+                name: name,
+                price: parseInt(price),
+                image: 'joy.png',
+                category: category,
+                rating: 4.5,
+                badge: 'NEW'
+            };
+            
+            products.push(newProduct);
+            initProducts();
+            loadAdminProducts();
+            showNotification('เพิ่มสินค้าสำเร็จ! ✅');
+        }
+
+        function editProduct(id) {
+            const product = products.find(p => p.id === id);
+            if (!product) return;
+            
+            const newName = prompt('ชื่อสินค้าใหม่:', product.name);
+            if (newName) product.name = newName;
+            
+            const newPrice = prompt('ราคาใหม่:', product.price);
+            if (newPrice) product.price = parseInt(newPrice);
+            
+            initProducts();
+            loadAdminProducts();
+            showNotification('แก้ไขสินค้าสำเร็จ! ✅');
+        }
+
+        function deleteProduct(id) {
+            if (!confirm('คุณแน่ใจหรือไม่ที่จะลบสินค้านี้?')) return;
+            
+            const index = products.findIndex(p => p.id === id);
+            if (index > -1) {
+                products.splice(index, 1);
+                initProducts();
+                loadAdminProducts();
+                showNotification('ลบสินค้าสำเร็จ! ✅');
+            }
+        }
+
+        // Settings Functions
+        function showSettings() {
+            document.getElementById('settingsModal').classList.add('active');
+            // Load current values
+            document.getElementById('newAdminUsername').value = adminCredentials.username;
+            document.getElementById('newAdminPassword').value = '';
+            document.getElementById('newAdminPin').value = '';
+        }
+
+        function closeSettings() {
+            document.getElementById('settingsModal').classList.remove('active');
+        }
+
+        function saveSettings() {
+            const newUsername = document.getElementById('newAdminUsername').value;
+            const newPassword = document.getElementById('newAdminPassword').value;
+            const newPin = document.getElementById('newAdminPin').value;
+
+            let updated = false;
+
+            // Update username
+            if (newUsername && newUsername !== adminCredentials.username) {
+                adminCredentials.username = newUsername;
+                updated = true;
+            }
+
+            // Update password
+            if (newPassword && newPassword.length >= 5) {
+                adminCredentials.password = newPassword;
+                updated = true;
+            } else if (newPassword && newPassword.length < 5) {
+                showNotification('รหัสผ่านต้องมีอย่างน้อย 5 ตัวอักษร! ⚠️');
+                return;
+            }
+
+            // Update PIN
+            if (newPin && newPin.length === 6) {
+                adminCredentials.pin = newPin;
+                updated = true;
+            } else if (newPin && newPin.length !== 6) {
+                showNotification('รหัส PIN ต้องเป็น 6 หลัก! ⚠️');
+                return;
+            }
+
+            if (updated) {
+                showNotification('บันทึกการตั้งค่าสำเร็จ! ✅');
+                closeSettings();
+                
+                // Show new credentials
+                setTimeout(() => {
+                    alert(`ข้อมูลใหม่:\n\nUsername: ${adminCredentials.username}\nPassword: ${adminCredentials.password}\nPIN: ${adminCredentials.pin}\n\n*กรุณาจดบันทึกไว้*`);
+                }, 500);
+            } else {
+                showNotification('ไม่มีการเปลี่ยนแปลง ℹ️');
+            }
+        }
+
+        // Initialize products
+        function initProducts() {
+            const grid = document.getElementById('productsGrid');
+            const filteredProducts = selectedCategory === 'ทั้งหมด' 
+                ? products 
+                : products.filter(p => p.category === selectedCategory);
+            
+            grid.innerHTML = filteredProducts.map(product => `
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="${product.image}" alt="${product.name}">
+                        ${product.featured ? '<div class="featured-badge">⭐ แนะนำ</div>' : ''}
+                        ${product.badge ? `<div class="product-badge">${product.badge}</div>` : ''}
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">${product.category}</div>
+                        <div class="product-name">${product.name}</div>
+                        <div class="product-rating">
+                            <span class="stars">⭐⭐⭐⭐⭐</span>
+                            <span>(${product.rating})</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">฿${product.price.toLocaleString()}</div>
+                            <button class="add-to-cart" onclick="addToCart(${product.id})">เพิ่มลงตะกร้า</button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Filter by category
+        function filterCategory(category) {
+            selectedCategory = category;
+            
+            // Update button states
+            document.querySelectorAll('.category-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+            
+            initProducts();
+        }
+
+        // Add to cart
+        function addToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            const existingItem = cart.find(item => item.id === productId);
+
+            if (existingItem) {
+                existingItem.quantity++;
+            } else {
+                cart.push({ ...product, quantity: 1 });
+            }
+
+            updateCart();
+            showNotification('เพิ่มสินค้าลงตะกร้าแล้ว! 🎉');
+        }
+
+        // Update cart
+        function updateCart() {
+            const cartCount = document.getElementById('cartCount');
+            const cartItemCount = document.getElementById('cartItemCount');
+            const cartItems = document.getElementById('cartItems');
+            const cartFooter = document.getElementById('cartFooter');
+            const totalPrice = document.getElementById('totalPrice');
+
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+
+            cartCount.textContent = totalItems;
+            cartItemCount.textContent = totalItems;
+
+            if (cart.length === 0) {
+                cartItems.innerHTML = `
+                    <div class="empty-cart">
+                        <div class="empty-cart-icon">🛒</div>
+                        <p>ตะกร้าสินค้าว่างเปล่า</p>
+                    </div>
+                `;
+                cartFooter.style.display = 'none';
+            } else {
+                cartItems.innerHTML = cart.map(item => `
+                    <div class="cart-item">
+                        <div class="cart-item-image">
+                            <img src="${item.image}" alt="${item.name}">
+                        </div>
+                        <div class="cart-item-info">
+                            <div class="cart-item-name">${item.name}</div>
+                            <div class="cart-item-price">฿${item.price.toLocaleString()}</div>
+                            <div class="cart-item-controls">
+                                <button class="qty-btn" onclick="updateQuantity(${item.id}, -1)">-</button>
+                                <span>${item.quantity}</span>
+                                <button class="qty-btn" onclick="updateQuantity(${item.id}, 1)">+</button>
+                                <button class="remove-btn" onclick="removeFromCart(${item.id})">ลบ</button>
+                            </div>
+                        </div>
+                    </div>
+                `).join('');
+                cartFooter.style.display = 'block';
+                totalPrice.textContent = `฿${total.toLocaleString()}`;
+            }
+        }
+
+        // Update quantity
+        function updateQuantity(productId, change) {
+            const item = cart.find(item => item.id === productId);
+            if (item) {
+                item.quantity += change;
+                if (item.quantity <= 0) {
+                    removeFromCart(productId);
+                } else {
+                    updateCart();
+                }
+            }
+        }
+
+        // Remove from cart
+        function removeFromCart(productId) {
+            cart = cart.filter(item => item.id !== productId);
+            updateCart();
+        }
+
+        // Toggle cart
+        function toggleCart() {
+            const modal = document.getElementById('cartModal');
+            const overlay = document.getElementById('cartOverlay');
+            modal.classList.toggle('active');
+            overlay.classList.toggle('active');
+        }
+
+        // Checkout
+        function checkout() {
+            if (cart.length === 0) return;
+            
+            if (!currentUser) {
+                showNotification('กรุณาเข้าสู่ระบบก่อนสั่งซื้อ! 🔐');
+                showLogin();
+                return;
+            }
+
+            if (currentUser.isAdmin) {
+                alert('ขอบคุณสำหรับการสั่งซื้อ! 🎉\nเราจะติดต่อกลับเร็วๆ นี้');
+                cart = [];
+                updateCart();
+                toggleCart();
+                return;
+            }
+
+            const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            const wallet = getUserWallet();
+
+            if (wallet < total) {
+                showNotification(`ยอดเงินไม่พอ! ต้องการ ฿${total.toLocaleString()} (มี ฿${wallet.toLocaleString()}) 💳`);
+                setTimeout(() => {
+                    showTopup();
+                }, 1000);
+                return;
+            }
+
+            if (confirm(`ยืนยันการสั่งซื้อ ฿${total.toLocaleString()}?\n\nยอดเงินคงเหลือหลังซื้อ: ฿${(wallet - total).toLocaleString()}`)) {
+                updateWallet(-total);
+                addTransaction('purchase', -total, `ซื้อสินค้า ${cart.length} รายการ`);
+                showNotification(`ซื้อสินค้าสำเร็จ! -฿${total.toLocaleString()} 🎉`);
+                cart = [];
+                updateCart();
+                toggleCart();
+            }
+        }
+
+        // Show notification
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.style.cssText = `
+                position: fixed;
+                top: 100px;
+                right: 20px;
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                color: white;
+                padding: 1rem 2rem;
+                border-radius: 10px;
+                box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+                z-index: 9999;
+                animation: slideIn 0.3s ease-out;
+            `;
+            notification.textContent = message;
+            document.body.appendChild(notification);
+
+            setTimeout(() => {
+                notification.style.animation = 'slideOut 0.3s ease-in';
+                setTimeout(() => notification.remove(), 300);
+            }, 2000);
+        }
+
+        // Initialize
+        initProducts();
+        checkAuth();
+    </script>
+</body>
+</html> 
